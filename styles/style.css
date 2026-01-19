@@ -144,6 +144,7 @@ body {
     display: flex;
     justify-content: center;
     gap: 8px;
+    margin-bottom: 100px;
 }
 
 .white-btn {
@@ -159,7 +160,53 @@ body {
     gap: 8px;
 }
 
+/* About section design  */
 
+.about {
+    margin: 0 200px;
+}
+.about-section {
+    color: white;
+    text-align: center;
+    margin-top: 50px;
+}
+.line {
+    text-align: center;
+}
+.about-title {
+    font-size: 3rem;
+    font-weight: 900;
+    margin-bottom: 16px;
+}
+
+.about-details {
+    font-size: 1rem;
+    line-height: 20px;
+    opacity: 80%;
+}
+
+.color-green {
+    color: #00FF88;
+    font-size: 3rem;
+}
+
+.review-section {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 120px;
+}
+.review-card>p {
+    line-height: 20px;
+    color: white;
+    opacity: 80%;
+}
+
+.review-card {
+    text-align: center;
+}
+.line {
+    padding: 80px;
+}
 
 
 
@@ -223,6 +270,33 @@ body {
         position: absolute;
         top: 20%;
         right: 50%;
+    }
+
+    .about {
+        max-width: 440px;
+        margin: 0 auto;
+        padding: o 20px;
+    }
+
+    .about-section {
+        display: grid;
+        grid-column: span 2;
+        justify-self: center;
+    }
+
+    .about-title {
+        font-size: 2rem;
+    }
+    .review-section {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px;
+        justify-items: center;
+    }
+    .line {
+        max-width: 400px;
+        display: flex;
+        justify-content: center;
     }
 }
 
