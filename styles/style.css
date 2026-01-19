@@ -1,0 +1,246 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+body {
+    background-color: #1A0B2E;
+}
+
+.banner {
+    max-width: 1600px;
+    margin: 0 auto;
+}
+
+/* shared styles */
+
+.display-flex {
+    display: flex;
+}
+
+.primary-btn {
+    padding: 12px 20px;
+    align-items: center;
+    background-image: linear-gradient(90deg, #F7E93F 0%, #FB09B4 51%, #9100F8 100%);
+    font-weight: 600;
+    color: white;
+    border: none;
+    border-radius: 46px;
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.btn {
+    padding: 12px 20px;
+    align-items: center;
+    background-image: linear-gradient(90deg, #F7E93F 0%, #FB09B4 51%, #9100F8 100%);
+    font-weight: 600;
+    color: white;
+    border: none;
+    border-radius: 46px;
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+/* navbar related styles */
+
+.navbar {
+    padding: 16px 0;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    align-items: center;
+}
+
+
+.nav-lists {
+    gap: 32px;
+}
+.nav-item {
+    list-style: none;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+}
+
+.menu-icon {
+    display: none;
+}
+
+.banner-container {
+    width: 100%;
+    align-items: center;
+    background-image: url("../assets/hero-bg.png");
+    background-size: cover;
+    background-position-x: center;
+}
+
+.banner-details {
+    font-size: 1rem;
+}
+
+.banner-image {
+    display: flex;
+    justify-content: center;
+    max-width: 100%;
+}
+.circle {
+    width: 350px;
+    display: flex;
+    justify-items: center;
+    position: relative;
+    margin-top: 100px;
+}
+.microphone {
+    width: 116px;
+    display: flex;
+    justify-items: center;
+    align-items: center;
+    position: absolute;
+    top: 40%;
+}
+
+.badge {
+    background-color: #00FF88;
+    width: 75px;
+    height: 38px;
+    border-radius: 45px;
+    text-align: center;
+    position: absolute;
+    padding: 8px 16px;
+    top: 30%;
+    left: 55%;
+}
+
+.banner-content {
+    text-align: center;
+}
+.banner-title {
+    font-size: 3.75rem;
+    font-weight: 900;
+    color: white;
+    padding-top: 40px;
+    padding-bottom: 8px;
+}
+.banner-details {
+    color: white;
+    padding-bottom: 8px;
+}
+
+.banner-btn {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+}
+
+.white-btn {
+    color: #00FF88;
+    padding: 12px 20px;
+    align-items: center;
+    font-weight: 600;
+    border: 1px solid #00FF88;
+    border-radius: 46px;
+    background-color: transparent;
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+
+
+
+
+
+
+
+
+
+
+/* Responsive layout */
+@media screen and (max-width: 576px) {
+    .banner {
+        max-width: 100%;
+        text-align: center;
+    }
+    .navbar {
+        display: flex;
+        justify-content: space-between;
+        max-width: 440px;
+    }
+
+    .nav-lists {
+        display: none;
+    }
+
+    .primary-btn {
+        display: none;
+    }
+    .menu-icon {
+        display: inline;
+    }
+
+    .banner-content {
+        max-width: 400px;
+        margin: 0 auto;
+    }
+    .banner-container {
+        max-width: 100%;
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position-x: center;
+    }
+    .banner-image {
+        max-width: 100%;
+    }
+    .circle {
+        margin-top: 40px;
+        max-width: 200px;
+        align-items: center;
+        display: flex;
+        justify-content: center;
+        position: relative;
+    }
+
+    .microphone {
+        max-width: 46px;
+        position: absolute;
+        top: 35%;
+    }
+    .badge {
+        position: absolute;
+        top: 20%;
+        right: 50%;
+    }
+}
+
+@media screen and (min-width: 992px) {
+    .banner-container {
+        background-position: center;
+    }
+    .circle {
+        position: relative;
+        margin-top: 40px;
+    }
+    .microphone {
+        position: absolute;
+        top: 27%;
+    }
+    .badge {
+        position: absolute;
+        top: 20%;
+        left: 56%;
+    }
+}
