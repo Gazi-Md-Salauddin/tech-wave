@@ -13,6 +13,7 @@
 
 body {
     background-color: #1A0B2E;
+    width: 100%;
 }
 
 .banner {
@@ -89,7 +90,7 @@ body {
 }
 
 .banner-container {
-    width: 100%;
+    max-width: 1600px;
     align-items: center;
     background-image: url("../assets/hero-bg.png");
     background-size: cover;
@@ -103,17 +104,17 @@ body {
 .banner-image {
     display: flex;
     justify-content: center;
-    max-width: 100%;
+    /* max-width: 100%; */
 }
 .circle {
-    width: 350px;
+    max-width: 350px;
     display: flex;
     justify-items: center;
     position: relative;
     margin-top: 100px;
 }
 .microphone {
-    width: 116px;
+    max-width: 116px;
     display: flex;
     justify-items: center;
     align-items: center;
@@ -171,7 +172,7 @@ body {
 /* About section design  */
 
 .about {
-    margin: 0 200px;
+    max-width: 1200px;
 }
 .about-section {
     color: white;
@@ -214,7 +215,7 @@ body {
 /* Why choose section  */
 
 .choose {
-    margin: 120px 200px;
+    max-width: 1200px;
 }
 .choose-section {
     display: grid;
@@ -282,7 +283,82 @@ body {
     margin-top: 16px;
 }
 
+/* Featured section  */
 
+.featured {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.video-card {
+    display: flex;
+    justify-content: space-between;
+    max-width: 380px;
+    margin-top: 40px;
+    gap: 30px;
+    background-color: #250D44;
+    border-radius: 25px;
+}
+
+.video-card iframe {
+    border-radius: 25px;
+}
+
+.video-title {
+    color: white;
+    font-size: 1.5rem;
+    font-weight: 900;
+    margin: 24px 24px 12px 24px;
+}
+
+.video-details {
+    color: white;
+    font-size: 1rem;
+    line-height: 24px;
+    margin: 12px 24px 12px 24px;
+}
+
+.video-timer {
+    color: #00FF88;
+    font-weight: 600;
+    margin-left: 24px;
+    align-items: center;
+}
+
+.featured {
+    max-width: 1200px;
+}
+
+.host-container {
+    max-width: 1200px;
+    display: flex;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.host-title {
+    font-size: 2rem;
+    font-weight: 900;
+    color: white;
+}
+
+.host-details {
+    color: white;
+    font-size: 1rem;
+    line-height: 24px;
+    opacity: 60%;
+    align-items: center;
+    margin-top: 16px;
+    margin-bottom: 16px;
+}
+
+.host-image {
+    align-items: center;
+}
+
+.host-content {
+    align-items: center;
+}
 
 
 
@@ -291,13 +367,14 @@ body {
 /* Responsive layout */
 @media screen and (max-width: 576px) {
     .banner {
-        max-width: 100%;
+        width: 100%;
         text-align: center;
     }
     .navbar {
         display: flex;
         justify-content: space-between;
-        max-width: 440px;
+        /* max-width: 400px; */
+        width: 100%;
     }
 
     .nav-lists {
@@ -308,11 +385,14 @@ body {
         display: none;
     }
     .menu-icon {
-        display: inline;
+        display: block;
+        width: 24px;
+        height: 24px;
+        overflow: hidden;
     }
 
     .banner-content {
-        max-width: 400px;
+        /* max-width: 400px; */
         margin: 0 auto;
     }
     .banner-container {
@@ -336,16 +416,17 @@ body {
     .microphone {
         max-width: 46px;
         position: absolute;
-        top: 35%;
+        top: 42%;
     }
     .badge {
         position: absolute;
-        top: 20%;
+        top: 25%;
         right: 50%;
     }
 
     .about {
         max-width: 440px;
+        width: 100%;
         margin: 0 auto;
         padding: o 20px;
     }
@@ -367,12 +448,13 @@ body {
     }
     .line {
         max-width: 400px;
+        width: 100%;
         display: flex;
         justify-content: center;
     }
 
     .choose {
-        margin: 40px 20px;
+        width: 100%;
     }
     .choose-section {
         display: grid;
@@ -380,6 +462,33 @@ body {
         grid-template-rows: repeat(1, 1fr);
         gap: 16px;
     }
+
+    .video-card {
+        max-width: 100%;
+        flex-direction: column;
+    }
+    .video-card iframe {
+        width: 100%;
+    }
+
+    .featured-section {
+        margin: 40px 20px;
+    }
+
+    .host {
+        /* max-width: 440px; */
+        margin: 40px 20px;
+        flex-direction: column;
+    }
+
+    .host-container {
+        flex-direction: column;
+        max-width: 100%;
+        margin-left: 20px;
+        margin-right: 20px;
+        text-align: center;
+    }
+
 }
 @media screen and (min-width: 992px) {
     .banner-container {
