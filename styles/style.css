@@ -485,11 +485,11 @@ body {
     .microphone {
         max-width: 46px;
         position: absolute;
-        top: 42%;
+        top: 23%;
     }
     .badge {
         position: absolute;
-        top: 25%;
+        top: 18%;
         right: 50%;
     }
 
